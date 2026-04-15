@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho da aplicação -->
+    <header class="app-header">
+        <h1 class="app-title">Minha To-Do List</h1>
+        <p class="app-subtitle">Organize suas tarefas do dia</p>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="container">
+
+        <!-- Seção de criação de nova tarefa -->
+        <section class="task-form-section">
+            <h2>Adicionar nova tarefa</h2>
+            <form id="task-form">
+                <div class="form-group">
+                    <label for="task-input">Tarefa</label>
+                    <input 
+                        type="text" 
+                        id="task-input" 
+                        class="task-input"
+                        placeholder="Digite sua tarefa..."
+                        required
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="priority-select">Prioridade</label>
+                    <select id="priority-select" class="priority-select" required>
+                        <option value="">Selecione</option>
+                        <option value="alta">Alta</option>
+                        <option value="media">Média</option>
+                        <option value="baixa">Baixa</option>
+                    </select>
+                </div>
+                <button type="submit" id="add-task-btn" class="add-task-btn">
+                    Adicionar Tarefa
+                </button>
+            </form>
+        </section>
+
+        <!-- Seção onde as tarefas serão exibidas dinamicamente -->
+        <section class="task-list-section">
+            <h2>Lista de Tarefas</h2>
+            <ul id="task-list" class="task-list">
+                <!-- As tarefas serão inseridas aqui dinamicamente -->
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Rodapé da aplicação -->
+    <footer class="app-footer">
+        <p>Projeto acadêmico - To-Do List</p>
+    </footer>
+
+    <!-- Link para o arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

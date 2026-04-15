@@ -1,0 +1,182 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #a855f7 0%, #c084fc 50%, #e879f9 100%); /* Gradiente suave em tons de roxo e lilás */
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* Fundo ocupa tela inteira */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centralização vertical e horizontal */
+}
+
+/* Cabeçalho */
+.app-header {
+    text-align: center;
+    margin-bottom: 20px; /* Espaçamento equilibrado acima do container */
+    margin-top: 20px;
+}
+
+.app-title {
+    font-size: 3.5em; /* Maior e moderna */
+    color: #f3e8ff; /* Lavanda clara, combina com fundo */
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Leve sombra */
+}
+
+.app-subtitle {
+    font-size: 1.3em;
+    color: #e9d5ff; /* Roxo claro */
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    padding: 30px;
+    background-color: #ffffff; /* Branco */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Sombra suave */
+}
+
+/* Seções de Tarefas */
+.task-form-section,
+.task-list-section {
+    background: #f8f9fa; /* Fundo leve */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+/* Formulário de Tarefas */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.task-input,
+.priority-select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    font-size: 1em;
+}
+
+.task-input:focus,
+.priority-select:focus {
+    border-color: #a855f7; /* Roxo principal */
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.3);
+    outline: none;
+}
+
+.add-task-btn {
+    background: linear-gradient(135deg, #a855f7 0%, #c084fc 100%); /* Gradiente roxo */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.3);
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.add-task-btn:hover {
+    background: linear-gradient(135deg, #c084fc 0%, #a855f7 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.4);
+}
+
+/* Lista de Tarefas */
+.task-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.task-list li {
+    padding: 20px; /* Espaçamento interno confortável */
+    border-bottom: none; /* Remover borda inferior para card */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px; /* Bordas arredondadas */
+    transition: all 0.3s ease; /* Transição suave */
+    background-color: #ffffff; /* Fundo branco */
+    margin-bottom: 15px; /* Espaçamento entre tarefas */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    position: relative; /* Para barra lateral */
+}
+
+.task-list li:hover {
+    background-color: #f9f9f9;
+    transform: scale(1.02); /* Leve aumento de escala */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Sombra mais forte */
+}
+
+.task-list li.completed {
+    text-decoration: line-through;
+    color: #888; /* Texto mais claro */
+    background-color: #f5f5f5; /* Fundo levemente acinzentado */
+    opacity: 0.8; /* Opacidade reduzida */
+}
+
+/* Barra Lateral de Prioridade */
+.task-list li.alta {
+    border-left: 8px solid #ff6b6b; /* Vermelho para alta */
+}
+
+.task-list li.media {
+    border-left: 8px solid #f7b731; /* Amarelo/laranja para média */
+}
+
+.task-list li.baixa {
+    border-left: 8px solid #2ecc71; /* Verde para baixa */
+}
+
+/* Botão Excluir */
+.delete-btn {
+    background-color: #ff4757; /* Vermelho */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 50%; /* Arredondado */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 0.9em;
+    margin-left: 10px; /* Alinhado à direita */
+}
+
+.delete-btn:hover {
+    background-color: #ff3742; /* Mais escuro no hover */
+}
+
+/* Cores de Prioridade */
+.priority-select option[value="alta"] {
+    background-color: #ff6b6b; /* vermelho suave */
+}
+
+.priority-select option[value="media"] {
+    background-color: #f7b731; /* amarelo/laranja */
+}
+
+.priority-select option[value="baixa"] {
+    background-color: #2ecc71; /* verde suave */
+}
+
+/* Rodapé */
+.app-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #e9d5ff; /* Roxo claro */
+}
